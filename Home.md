@@ -12,7 +12,7 @@ You're back? Alright, let's continue.
 There are many ways to install and use C++ depending on platform and IDE (if any). This wiki will cover the methods I frequently use.
 
 ## Windows
-For Windows, I have two main IDEs: Notepad++ and Code::Blocks.  
+For Windows, I have two main IDEs: [[Notepad++|Notepad-Setup]] and Code::Blocks.  
 The Notepad++ setup is lightweight and portable while the Code::Blocks setup is extensible and full featured.
 
 ## Linux
