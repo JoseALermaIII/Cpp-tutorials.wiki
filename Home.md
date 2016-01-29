@@ -3,7 +3,7 @@ Welcome to the Cpp-tutorials wiki!
 # Introduction  
 C++ is ubiquitous and is better documented elsewhere, so the wiki will not cover the language itself.  
 
-For a better intro, get lost in Wikipedia's [C++](https://en.wikipedia.org/wiki/C%2B%2B) page for a day or so and come back.
+For a better intro, get lost in [Wikipedia's C++](https://en.wikipedia.org/wiki/C%2B%2B) page for a day or so and come back.
 
 _Looks up then puts down Steam Controller_  
 You're back? Alright, let's continue.
