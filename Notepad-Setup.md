@@ -5,7 +5,7 @@ For more information, check out the [Notepad++ Official Website](https://notepad
 # Getting Started
 For my purposes, I use a portable version of Notepad++ so that I can literally code C++ anywhere with a USB port. While the official Notepad++ installer has an option to extract the files into a directory for portability, I prefer the organization and flexibility of the [PortableApps.com version](http://portableapps.com/apps/development/notepadpp_portable).
 
-As a platform, [PA.c](http://portableapps.com/) has the ability to essentially turn your storage media into a personalized, portable workstation.
+As a platform, [PA.c](http://portableapps.com/) has the ability to essentially turn your storage media into a personalized, portable workstation that can automate updating all of the software you use.
 # Compiler
 Unfortunately, Notepad++ is a text editor, but not a compiler; however, it provides many tools to integrate compilers.
 
