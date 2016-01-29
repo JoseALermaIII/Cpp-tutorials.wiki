@@ -6,11 +6,18 @@ For more information, check out the [Notepad++ Official Website](https://notepad
 For my purposes, I use a portable version of Notepad++ so that I can literally code C++ anywhere with a USB port. While the official Notepad++ installer has an option to extract the files into a directory for portability, I prefer the organization and flexibility of the [PortableApps.com version](http://portableapps.com/apps/development/notepadpp_portable).
 
 As a platform, [PA.c](http://portableapps.com/) has the ability to essentially turn your storage media into a personalized, portable workstation that can automate updating all of the software you use.
-# Compiler
+## Digital Mars Compiler
 Unfortunately, Notepad++ is a text editor, but not a compiler; however, it provides many tools to integrate compilers.
 
 To strike a balance between lightweight and full featured, I went with the [Digital Mars C++ Compiler](http://digitalmars.com/download/dmcpp.html).
 
+If you get the compiler on its own, you have to get Digital Mars' port of the STL along with it.  
+Extract the STLport.zip in the same folder as the compiler (the dm folder) and modify the INCLUDE line of the file \dm\bin\sc.ini to be:
+
+    INCLUDE="%@P%\..\stlport\stlport";"%@P%\..\include";"%@P%\..\mfc\include";%INCLUDE%
+
+
+## Notepad++ Configuration
 Unfortunately, in order to [setup a Run command](http://docs.notepad-plus-plus.org/index.php/Defining_User_Commands) under the Run menu, the path to the Digital Mars Compiler must be added to your environment variables. The relevant run command is like so:  
 
     cmd /K "dmc.exe -o "$(FULL_CURRENT_PATH)""
@@ -19,7 +26,7 @@ And name it "Run DMC" or whatever you like.
 
 Though not tested, you can, theoretically, put the compiler folder in the same folder as your source file and use the following command:
 
-    cmd /K "$(CURRENT_DIRECTORY)\dmc\dmc.exe"
+    cmd /K "$(CURRENT_DIRECTORY)\dm\dmc.exe"
 
 Which would let you not have to setup an environment variable and be more portable.
 
@@ -28,6 +35,7 @@ To setup a Run command to automatically run the executable made by the compiler,
     cmd /K "$(CURRENT_DIRECTORY)\$(NAME_PART).exe"
 
 And name it "Run EXE" or whatever you like. Note that this run command takes advantage of the Digital Mars compiler outputting the executable in the same folder as the source by default.
+
 # Alternatives
 If none of these work out, you can use PA.c's many other applications to create your own development environment.
 
