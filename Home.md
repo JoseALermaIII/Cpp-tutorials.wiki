@@ -16,7 +16,7 @@ For Windows, I have two main IDEs: [[Notepad++|Notepad-Setup]] and [[Code::Block
 The Notepad++ setup is lightweight and portable while the Code::Blocks setup is extensible and full featured.
 
 ## Linux
-For Linux, I have two main IDEs: Vim and [[Code::Blocks|CodeBlocks]].
+For Linux, I have two main IDEs: [[Vim|vim]] and [[Code::Blocks|CodeBlocks]].
 The Vim setup is lightweight and available without too much effort while the Code::Blocks setup is extensible and full featured.
 
 While I have a couple of Linux boxes (at the moment), I am very security minded when it comes to my Linux machines, so I prefer to run a Development Virtual Machine of Linux on Windows. Excessive, yes, but taking snapshots, cloning, and reinstalling virtual machines is much easier than physical machines.
@@ -26,4 +26,4 @@ Regrettably, potatoes only run assembly.
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executable programs written from code on the Internet can end up doing bad things.
-> Read and understand any code you copy and paste before running it.
+> Read and understand all code you copy and paste before running it.
